@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://hojobul.github.io/mc-crash-analyzer/sitemap.xml
